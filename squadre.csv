@@ -2,11 +2,12 @@ Squadra,Cognome Nome,Numero,Certificato,Scad. Certificato,NO,Scad.Tesseramento,
 ANACONDAS,Matteo Bruno (Giugno 2001),7,OK,28/03/2027,NO,,Firma da Golee
 ANACONDAS,Angelo Albanese (Capitano),8,OK,,OK,,Firma Estratta
 ANACONDAS,Giuseppe Amorello,13,OK,,OK,,Firma Estratta
+ANACONDAS,Gaetano Tinnirello,17,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 ANACONDAS,Nanni D'amico,23,OK,,OK,,Firma Estratta
 ANACONDAS,Andrea Schirò,25,OK,27/10/2027,NO,,Firma da Golee
 ANACONDAS,Stefano Piazza (Portiere),27,OK,09/11/2027,NO,,Firma da Golee
 ANACONDAS,Giuseppe Selvaggio,77,OK,22/01/2027,OK,,Firma Estratta
-ANTS,Giovanni Cinà (Capitano),10,OK,,RINNOVO IMMEDIATO,,Firma Estratta
+ANTS,Giovanni Cinà,10,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 ANTS,Domenico Giglio,11,OK,14/07/2027,NO,,Firma da Golee
 ANTS,Federico La barbera,14,OK,21/09/2027,NO,,Firma da Golee
 ANTS,Gabriele Savoca,17,OK,28/09/2027,NO,,Firma da Golee
@@ -60,6 +61,7 @@ BISONS,Giuseppe Russello,13,OK,,OK,,Firma Estratta
 BISONS,Giulio Costanza,21,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BISONS,Bruno Piromalli,26,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BISONS,Eugenio Monaco (Portiere),47,OK,,RINNOVO IMMEDIATO,,Firma Estratta
+BISONS,Giuseppe Pane,69,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BLACK MAMBA,Antonio Di marco,7,OK,25/11/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 BLACK MAMBA,Alessandro Di girolamo,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BLACK MAMBA,Francesco Di giovanni (Capitano),10,OK,04/12/2026,OK,,Firma Estratta
@@ -121,6 +123,8 @@ CROWS,Riccardo Di paola,17,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 CROWS,Salvo Gelfo,22,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 CROWS,Benny Cusimano (Portiere),32,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 CROWS,Marco Pivetti,69,OK,,OK,,Firma Estratta
+CROWS,Alessandro Di girolamo,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
+CROWS,Salvo Terzo,21,OK,,OK,,Firma Estratta
 ORGANIZZAZIONE,Cristian Bonura,0,,,OK,,
 ORGANIZZAZIONE,Cristian Ferro,0,,,RINNOVO IMMEDIATO,,
 ORGANIZZAZIONE,Erick Rosario Coniglio,0,,,RINNOVO IMMEDIATO,,
@@ -143,6 +147,7 @@ DRAGONS,Nicholas Pilo,11,OK,,OK,,Firma Estratta
 DRAGONS,Salvo Lucchese,16,OK,19/10/2027,NO,,Firma da Golee
 DRAGONS,Angelo Albanese (Capitano),21,OK,,OK,,Firma Estratta
 DRAGONS,Samuele Macaluso,22,OK,,RINNOVO IMMEDIATO,,Firma Estratta
+DRAGONS,Nanni D'amico,23,OK,,OK,,Firma Estratta
 DRAGONS,Umberto Lo Monaco (Portiere),49,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 DRAGONS,Alessio Leonardi,77,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 DRAGONS,Manuel Ganci,99,OK,08/12/2026,OK,,Firma Estratta
@@ -171,7 +176,7 @@ FLAMINGOS,Jesinho,9,OK,12/10/2027,NO,,Firma da Golee
 FLAMINGOS,Gigi,10,OK,14/10/2027,NO,,Firma da Golee
 FLAMINGOS,Danistan Johnson,11,OK,29/10/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 FLAMINGOS,Domenico Gugliemo (Portiere),13,OK,15/09/2027,NO,,Firma da Golee
-FLAMINGOS,Kite,19,OK,26/11/2026,NO,,Firma da Golee
+FLAMINGOS,Kite,19,DA RINNOVARE,,NO,,Firma da Golee
 FLAMINGOS,Nive,20,OK,,OK,,Firma Estratta
 FLAMINGOS,Janan,21,OK,14/10/2027,NO,,Firma da Golee
 FOXES,Samuele Arcilesi,1,OK,16/09/2027,NO,,Firma da Golee
@@ -191,7 +196,7 @@ GIBBONS,Giovanni Compagno (Portiere),1,OK,08/06/2027,NO,,Firma da Golee
 GIBBONS,Antonio Scianna,3,OK,28/04/2027,NO,,Firma da Golee
 GIBBONS,Federico Vitale,4,OK,28/04/2027,NO,,Firma da Golee
 GIBBONS,Emanuele La Bella,8,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
-GIBBONS,Gabriele Lo verso (Capitano),10,OK,,RINNOVO IMMEDIATO,,Firma Estratta
+GIBBONS,Gabriele Lo verso,10,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 GIBBONS,Mattia La fata,20,OK,18/10/2027,NO,,Firma da Golee
 GIBBONS,Claudio Giordano,22,OK,23/10/2027,NO,,Firma da Golee
 GIBBONS,Davide Marascia,66,OK,07/07/2027,NO,,Firma da Golee
@@ -219,6 +224,7 @@ GRIFFINS,Manuel La gattuta,9,OK,,OK,,Firma Estratta
 GRIFFINS,Salvatore Maone,10,OK,,NO,,Firma Estratta
 GRIFFINS,Gianluca Montevago,16,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 GRIFFINS,Antonino Lo verso,17,OK,13/02/2027,RINNOVO IMMEDIATO,,Firma Estratta
+GRIFFINS,Antonino Picciurro,21,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 GRIFFINS,Nicolò Aiello,28,OK,03/12/2026,NO,,Firma da Golee
 GRIFFINS,Mariano Alonzo,31,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 GRIFFINS,Pino Greco (Capitano),38,OK,,OK,,Firma Estratta
@@ -261,7 +267,9 @@ KANGAROOS,Michael Pedivellano (Capitano),11,OK,,RINNOVO IMMEDIATO,,Firma Estratt
 KANGAROOS,Marco La motta,17,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 KANGAROOS,Alessandro Marino,21,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 KANGAROOS,Fabio Errante (Portiere),41,OK,23/02/2027,RINNOVO IMMEDIATO,,Firma Estratta
-KING COBRAS,Giorgio Zangara (Portiere),73,ASSENTE,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
+KANGAROOS,Cristian Corrao,19,OK,25/05/2027,NO,,Firma da Golee
+KANGAROOS,Giovanni Cinà,95,OK,,RINNOVO IMMEDIATO,,Firma Estratta
+KING COBRAS,Giorgio Zangara (Portiere),73,OK,09/09/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 KING COBRAS,Giuseppe Montalto,4,OK,,OK,,Firma Estratta
 KING COBRAS,Rosario Di maria,6,OK,14/10/2027,NO,,Firma da Golee
 KING COBRAS,Leo Tomasello,7,OK,14/09/2027,NO,,Firma da Golee
@@ -281,7 +289,7 @@ KRAKENS,Salvo Terzo,21,OK,,OK,,Firma Estratta
 LADYBUGS,Giuseppe Zappavigna (Capitano),4,OK,,OK,,Firma Estratta
 LADYBUGS,Gabriele Baglione,7,OK,,OK,,Firma Estratta
 LADYBUGS,Michele Piscitello,9,OK,,OK,,Firma Estratta
-LADYBUGS,Gaetano Stagno,10,OK,29/11/2026,OK,,Firma Estratta
+LADYBUGS,Gaetano Stagno,10,DA RINNOVARE,,OK,,Firma Estratta
 LADYBUGS,Giuseppe Orso,11,OK,,OK,,Firma Estratta
 LADYBUGS,Cristian Selvaggio,21,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 LADYBUGS,Piero Caruso,22,OK,,OK,,Firma Estratta
@@ -299,6 +307,7 @@ LAMAS,Alessandro Priolo,29,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 LEOPARDS,Angelo Rubino,4,OK,23/10/2027,NO,,Firma da Golee
 LEOPARDS,Shaidul Abdul,6,OK,13/01/2027,NO,,Firma da Golee
 LEOPARDS,Salvo Mastrolembo,7,OK,22/12/2026,OK,19/01/2027,Firma Estratta
+LEOPARDS,Mattia Siragusa,10,OK,03/02/2027,OK,,Firma Estratta
 LEOPARDS,Alessio Occello (Capitano),17,OK,,OK,,Firma Estratta
 LEOPARDS,Giovanni Licata,18,OK,,OK,,Firma Estratta
 LEOPARDS,Vincenzo Bonanno (Portiere),20,OK,,RINNOVO IMMEDIATO,,Firma Estratta
@@ -312,6 +321,8 @@ MAMMUTS,Vincenzo Amato,17,OK,,OK,,Firma Estratta
 MAMMUTS,Jonny Bompasso (Portiere),22,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 MAMMUTS,Michele Spalma,29,OK,26/10/2027,NO,,Firma da Golee
 MAMMUTS,Ignazio Arena,38,OK,,OK,,Firma Estratta
+MAMMUTS,Domenico Clemente,69,OK,,OK,,Firma Estratta
+MAMMUTS,Davide Bartolotta,28,OK,,OK,,Firma Estratta
 MANTAS,Vincenzo Sciacchitano (Portiere),1,OK,07/09/2027,NO,,Firma da Golee
 MANTAS,Alfonso Magnasco,5,OK,07/10/2027,NO,,Firma da Golee
 MANTAS,Filippo Raia,7,OK,20/10/2027,NO,,Firma da Golee
@@ -332,6 +343,8 @@ MONKEYS,Giuseppe Lipari,19,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 MONKEYS,Dario Giacalone (Capitano),21,OK,,OK,,Firma Estratta
 MONKEYS,Davide Quaranta,40,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 MONKEYS,Davide Marasà,104,OK,,RINNOVO IMMEDIATO,,Firma Estratta
+MONKEYS,Daniele Tuzzolino,18,OK,25/11/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
+MONKEYS,Alessio Perez,99,OK,26/03/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 OCTOPUS,Domenico La porta (Portiere),1,OK,22/10/2027,NO,,Firma da Golee
 OCTOPUS,Samuele Nicosia,7,OK,,OK,,Firma Estratta
 OCTOPUS,Salvo Ferrante,10,OK,,OK,,Firma Estratta
@@ -351,6 +364,7 @@ ORANGUTANS,Vincenzo Di paola,22,OK,,OK,,Firma Estratta
 ORANGUTANS,Antonio Pili,80,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 ORANGUTANS,Marcello Gaglio,99,OK,05/10/2027,NO,,Firma da Golee
 ORCAS,Alessio Misseri,6,OK,07/02/2027,NO,,Firma da Golee
+ORCAS,Mattia Siragusa,7,OK,03/02/2027,OK,,Firma Estratta
 ORCAS,Gaetano Lannino,8,OK,,OK,,Firma Estratta
 ORCAS,Manuel Misseri,9,OK,07/02/2027,NO,,Firma da Golee
 ORCAS,Pietro Bucchieri,10,OK,,OK,,Firma Estratta
@@ -383,7 +397,7 @@ PARROTS,Dennis Celesia,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 PARROTS,Emilio Catinella (Capitano),10,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 PARROTS,Angelo Di Pietra,11,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 PARROTS,Marco Di paola,17,OK,05/12/2026,OK,19/01/2027,Firma Estratta
-PARROTS,Giorgio Croce,18,DA RINNOVARE,,RINNOVO IMMEDIATO,,Firma Estratta
+PARROTS,Giorgio Croce,18,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 PARROTS,Mirko Di paola (Portiere),99,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 PEGASOS,Alessandro Basile (Portiere),1,OK,16/12/2026,OK,,Firma Estratta
 PEGASOS,Matteo Megna,7,OK,15/10/2027,NO,,Firma da Golee
@@ -426,7 +440,7 @@ RACCONS,Giuseppe Palmeri,10,OK,,OK,,Firma Estratta
 RACCONS,Giovanni Colletta,15,OK,,OK,,Firma Estratta
 RACCONS,Giulio Macaluso,21,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 RACCONS,Gabriele Macaluso,22,OK,,RINNOVO IMMEDIATO,,Firma Estratta
-RACCONS,Antonino Picciurro (Capitano),27,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
+RACCONS,Antonino Picciurro,27,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 RACCONS,Vincenzo La vardera (Portiere),70,OK,17/10/2027,NO,,Firma da Golee
 RATS,Francesco Pizzurro (Portiere),1,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 RATS,Giuseppe Bellanti,4,OK,07/10/2027,NO,,Firma da Golee
@@ -489,13 +503,15 @@ T-REXES,Domenico Cracolici,11,OK,,OK,,Firma Estratta
 T-REXES,Samuele Altieri,17,OK,20/02/2027,OK,24/11/2026,Firma Estratta
 T-REXES,Paolo Cusimano,20,OK,23/09/2027,NO,,Firma da Golee
 T-REXES,Salvo Romeo,33,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
-T-REXES,Giuseppe Noto,21,OK,,OK,,Firma Estratta
+T-REXES,Christian Cangemi,77,OK,12/11/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
+T-REXES,Giuseppe Noto (Capitano),21,OK,,OK,,Firma Estratta
 TIGERS,Luca Taormina Oliveira,5,OK,15/10/2027,NO,,Firma da Golee
 TIGERS,Alessio Barone,6,OK,14/09/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 TIGERS,Calogero Simonetti (Capitano),7,OK,07/10/2027,NO,,Firma da Golee
 TIGERS,Antonino Di gregorio,9,OK,26/10/2027,NO,,Firma da Golee
 TIGERS,Federico Raccuglia,10,OK,06/08/2027,NO,,Firma da Golee
 TIGERS,Gabriele Raccuglia,17,OK,11/09/2027,NO,,Firma da Golee
+TIGERS,Gabriele Lo verso,19,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 TIGERS,Luigi Raccuglia,46,OK,15/10/2027,NO,,Firma da Golee
 TIGERS,Salvatore Camarda (Portiere),99,OK,12/09/2027,NO,,Firma da Golee
 UNICORNS,Emanuele Marino (Portiere),1,OK,,RINNOVO IMMEDIATO,,Firma Estratta
@@ -506,6 +522,7 @@ UNICORNS,Giuseppe Aruta (Capitano),19,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 UNICORNS,Andrea Marsala,21,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 UNICORNS,Emanuele Vaccaro,32,OK,,OK,,Firma Estratta
 UNICORNS,Antonio Faldini,90,OK,02/10/2027,NO,,Firma da Golee
+UNICORNS,Vittorio Calì,17,OK,,OK,,Firma Estratta
 WHALES,Gianmarco Li volsi,3,OK,05/06/2027,NO,,Firma da Golee
 WHALES,Marco Prestigiacomo,"3,5",OK,,RINNOVO IMMEDIATO,,Firma Estratta
 WHALES,Mario Albanese,7,OK,,OK,,Firma Estratta
@@ -520,6 +537,7 @@ WHITE PANTHERS ,Giovanni Gottuso (Portiere),12,OK,,RINNOVO IMMEDIATO,,Firma Estr
 WHITE PANTHERS ,Cristian Billeci,21,OK,20/10/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 WHITE PANTHERS ,Natale D'amore,29,OK,,OK,,Firma Estratta
 WHITE PANTHERS ,Carlo Virzì,33,OK,,OK,,Firma Estratta
+WHITE PANTHERS ,Kevin Pilo,69,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 WHITE PANTHERS ,Alessandro Billeci (Capitano),92,OK,,OK,,Firma Estratta
 WOLVES ,Alessandro Anselmo (Portiere),1,OK,,OK,,Firma Estratta
 WOLVES ,Giuseppe Lo nardo,45,OK,13/11/2027,NO,,Firma da Golee
@@ -571,13 +589,13 @@ DIRIGENTE,Nessuno (King Cobras),,,,,,
 DIRIGENTE,Giuseppe Mendola/Andrea Cannioto (Krakens),,,,,,
 DIRIGENTE,Padre Pietro Caruso (Ladybugs),,,,,,
 DIRIGENTE,Nessuno (Lamas),,,,,,
-DIRIGENTE,Mattia Siragusa (Leopards),,,,,,
+DIRIGENTE,Nessuno (Leopards),,,,,,
 DIRIGENTE,Nessuno (Mammuts),,,,,,
 DIRIGENTE,Nessuno (Mantas),,,,,,
 DIRIGENTE,Nessuno (Monkeys),,,,,,
 DIRIGENTE,Nessuno (Octopus),,,,,,
 DIRIGENTE,Nessuno (Orangutans),,,,,,
-DIRIGENTE,Mattia Siragusa (Orcas),,,,,,
+DIRIGENTE,Nessuno (Orcas),,,,,,
 DIRIGENTE,Nessuno (Owls),,,,,,
 DIRIGENTE,Nessuno (Pandas),,,,,,
 DIRIGENTE,Giorgia Di Paola (Parrots),,,,,,
