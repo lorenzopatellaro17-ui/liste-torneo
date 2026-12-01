@@ -80,6 +80,7 @@ BOARS,Onofrio Frisina,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BOARS,Dino Barbaro,10,OK,30/07/2027,NO,,Firma da Golee
 BOARS,Rosario Caminita,17,OK,15/10/2027,NO,,Firma da Golee
 BOARS,Totò Ferrara,22,OK,08/09/2027,NO,,Firma da Golee
+BUFFALOES,Ivan Pistone (Portiere),1,OK,15/10/2027,NO,,Firma da Golee
 BUFFALOES,Gabriele Rizzo,7,OK,,OK,,Firma Estratta
 BUFFALOES,Gabriele Abbate,8,OK,30/09/2027,NO,,Firma da Golee
 BUFFALOES,Niko Matraschia,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
@@ -177,7 +178,7 @@ FLAMINGOS,Jesinho,9,OK,12/10/2027,NO,,Firma da Golee
 FLAMINGOS,Gigi,10,OK,14/10/2027,NO,,Firma da Golee
 FLAMINGOS,Danistan Johnson,11,OK,29/10/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 FLAMINGOS,Domenico Gugliemo (Portiere),13,OK,15/09/2027,NO,,Firma da Golee
-FLAMINGOS,Kite,19,DA RINNOVARE,,NO,,Firma da Golee
+FLAMINGOS,Kite,19,OK,30/11/2027,NO,,Firma da Golee
 FLAMINGOS,Nive,20,OK,,OK,,Firma Estratta
 FLAMINGOS,Janan,21,OK,14/10/2027,NO,,Firma da Golee
 FOXES,Samuele Arcilesi,1,OK,16/09/2027,NO,,Firma da Golee
@@ -249,14 +250,16 @@ HYPPOS,Samuele Viola,21,OK,,OK,18/12/2026,Firma Estratta
 HYPPOS,Totò Lombardo (Portiere),29,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 HYPPOS,Fabio Vitale,77,OK,23/10/2027,NO,,Firma da Golee
 HYPPOS,Alessio Occello (Capitano),99,OK,,OK,,Firma Estratta
-JAGUARS,Carmelo Branca (Portiere),1,OK,,OK,,Firma Estratta
+JAGUARS,Giovanni Branca (Portiere),1,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 JAGUARS,Carmelo Benefazio (Capitano),5,OK,,OK,,Firma Estratta
 JAGUARS,Giuseppe Moglie,11,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 JAGUARS,Salvo Lombardo,17,OK,,NO,,Firma Estratta
 JAGUARS,Giuseppe Sferruzza,21,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 JAGUARS,Giacomo Zarcone,27,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 JAGUARS,Alberto Damiano,69,OK,22/10/2027,NO,,Firma da Golee
+JOLLY,Carmelo Branca (Portiere),0,OK,,OK,,Firma Estratta
 JOLLY,Alessio Tumminello,0,DA RINNOVARE,,RINNOVO IMMEDIATO,,Firma Estratta
+JOLLY,Emanuele Marino (Portiere),0,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 JOLLY,Angelo Richichi,0,OK,,OK,,Firma Estratta
 JOLLY,Michele Gandolfo,0,OK,22/01/2027,OK,,Firma Estratta
 JOLLY,Vincenzo Giaconia,0,OK,,OK,,Firma Estratta
@@ -515,7 +518,7 @@ TIGERS,Gabriele Raccuglia,17,OK,11/09/2027,NO,,Firma da Golee
 TIGERS,Gabriele Lo verso,19,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 TIGERS,Luigi Raccuglia,46,OK,15/10/2027,NO,,Firma da Golee
 TIGERS,Salvatore Camarda (Portiere),99,OK,12/09/2027,NO,,Firma da Golee
-UNICORNS,Emanuele Marino (Portiere),1,OK,,RINNOVO IMMEDIATO,,Firma Estratta
+UNICORNS,Salvatore Marino (Portiere),20,OK,30/11/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 UNICORNS,Samuele Mazzola,4,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 UNICORNS,Roberto Pizzimenti,7,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 UNICORNS,Antonino Aruta,14,OK,,RINNOVO IMMEDIATO,,Firma Estratta
@@ -619,7 +622,5 @@ DIRIGENTE,"Se si presenta, ok Gigi Bonfardino (White Panthers)",,,,,,
 DIRIGENTE,Nessuno (Wolves),,,,,,
 DIRIGENTE,Nessuno (Zebras),,,,,,
 SVINCOLATI,Giuseppe La Torre,,,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
-SVINCOLATI,Giovanni Branca (Portiere),1,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 SVINCOLATI,Leonardo Mangione (Portiere),27,OK,27/08/2027,NO,,Firma da Golee
 SVINCOLATI,Francesco Teresi,23,OK,,RINNOVO IMMEDIATO,,Firma Estratta
-SVINCOLATI,Ivan Pistone (Portiere),1,OK,15/10/2027,NO,,Firma da Golee
