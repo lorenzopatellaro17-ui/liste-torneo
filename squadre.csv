@@ -64,7 +64,7 @@ BISONS,Eugenio Monaco (Portiere),47,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BISONS,Giuseppe Pane,69,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BLACK MAMBA,Antonio Di marco,7,OK,25/11/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 BLACK MAMBA,Alessandro Di girolamo,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
-BLACK MAMBA,Francesco Di giovanni (Capitano),10,OK,04/12/2026,OK,,Firma Estratta
+BLACK MAMBA,Francesco Di giovanni (Capitano),10,DA RINNOVARE,,OK,,Firma Estratta
 BLACK MAMBA,Dario Amato (Portiere),12,OK,12/03/2027,NO,,Firma da Golee
 BLACK MAMBA,Francesco Guarneri,17,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BLACK MAMBA,Giuliano Randazzo,20,OK,15/10/2027,NO,,Firma da Golee
@@ -78,9 +78,12 @@ BOARS,Giovanni Lombardo (Capitano),6,OK,10/01/2027,NO,,Firma da Golee
 BOARS,Nicolò Salitore,8,OK,14/04/2027,NO,,Firma da Golee
 BOARS,Onofrio Frisina,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BOARS,Dino Barbaro,10,OK,30/07/2027,NO,,Firma da Golee
+BOARS,Salvatore Varrica,11,OK,07/12/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 BOARS,Rosario Caminita,17,OK,15/10/2027,NO,,Firma da Golee
 BOARS,Totò Ferrara,22,OK,08/09/2027,NO,,Firma da Golee
+BOARS,Danilo Imbergamo,23,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 BUFFALOES,Ivan Pistone (Portiere),1,OK,15/10/2027,NO,,Firma da Golee
+BUFFALOES,Raffaele Chianello,6,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 BUFFALOES,Gabriele Rizzo,7,OK,,OK,,Firma Estratta
 BUFFALOES,Gabriele Abbate,8,OK,30/09/2027,NO,,Firma da Golee
 BUFFALOES,Niko Matraschia,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
@@ -152,7 +155,7 @@ DRAGONS,Samuele Macaluso,22,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 DRAGONS,Nanni D'amico,23,OK,,OK,,Firma Estratta
 DRAGONS,Umberto Lo Monaco (Portiere),49,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 DRAGONS,Alessio Leonardi,77,OK,,RINNOVO IMMEDIATO,,Firma Estratta
-DRAGONS,Manuel Ganci,99,OK,08/12/2026,OK,,Firma Estratta
+DRAGONS,Manuel Ganci,99,OK,,OK,,Firma Estratta
 EAGLES,Michele Bisanti,7,OK,,OK,,Firma Estratta
 EAGLES,Gaetano Pizzo,9,OK,,OK,,Firma Estratta
 EAGLES,Leonardo Vesco,10,OK,,RINNOVO IMMEDIATO,,Firma Estratta
@@ -211,7 +214,7 @@ GOATS,Salvatore Lo piccolo,13,OK,,OK,,Firma Estratta
 GOATS,Natale De Stefano (Capitano),17,OK,,OK,,Firma Estratta
 GOATS,Simone Vaccaro,22,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 GOATS,Giuseppe Corona,23,OK,09/01/2027,RINNOVO IMMEDIATO,,Firma Estratta
-GOATS,Andrea Ruisi,88,OK,11/12/2026,RINNOVO IMMEDIATO,,Firma Estratta
+GOATS,Andrea Ruisi,88,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 GORILLAS,Angelo Alaimo (Portiere),1,OK,21/10/2027,NO,,Firma da Golee
 GORILLAS,Alessandro Cascino (Portiere),99,OK,29/06/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 GORILLAS,Giuseppe Ferreri,9,OK,10/02/2027,NO,,Firma da Golee
@@ -228,7 +231,7 @@ GRIFFINS,Salvatore Maone,10,OK,,NO,,Firma Estratta
 GRIFFINS,Gianluca Montevago,16,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 GRIFFINS,Antonino Lo verso,17,OK,13/02/2027,RINNOVO IMMEDIATO,,Firma Estratta
 GRIFFINS,Antonino Picciurro,21,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
-GRIFFINS,Nicolò Aiello,28,OK,03/12/2026,NO,,Firma da Golee
+GRIFFINS,Nicolò Aiello,28,DA RINNOVARE,,NO,,Firma da Golee
 GRIFFINS,Mariano Alonzo,31,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 GRIFFINS,Pino Greco (Capitano),38,OK,,OK,,Firma Estratta
 GRIFFINS,Antonino Clemente,98,OK,,OK,,Firma Estratta
@@ -262,7 +265,6 @@ JAGUARS,Alberto Damiano,69,OK,22/10/2027,NO,,Firma da Golee
 JOLLY,Carmelo Branca (Portiere),0,OK,,OK,,Firma Estratta
 JOLLY,Alessio Tumminello,0,DA RINNOVARE,,RINNOVO IMMEDIATO,,Firma Estratta
 JOLLY,Emanuele Marino (Portiere),0,OK,,RINNOVO IMMEDIATO,,Firma Estratta
-JOLLY,Angelo Richichi,0,OK,,OK,,Firma Estratta
 JOLLY,Michele Gandolfo,0,OK,22/01/2027,OK,,Firma Estratta
 JOLLY,Vincenzo Giaconia,0,OK,,OK,,Firma Estratta
 JOLLY,Vincenzo Mattia Lipari,0,OK,21/10/2027,NO,,Firma da Golee
@@ -395,6 +397,7 @@ PANDAS,Angelo Iacona,9,OK,,OK,,Firma Estratta
 PANDAS,Salvo Filiberto,10,OK,12/10/2027,NO,,Firma da Golee
 PANDAS,Dario Santoro,15,OK,,OK,,Firma Estratta
 PANDAS,Giuseppe Valenti,22,OK,15/10/2027,NO,,Firma da Golee
+PANDAS,Angelo Richichi,23,OK,,OK,,Firma Estratta
 PANDAS,Kevin Iacona,30,OK,15/10/2027,NO,,Firma da Golee
 PANDAS,Luca Tesauro (Portiere),44,OK,05/10/2027,NO,,Firma da Golee
 PARROTS,Giuseppe Ammirata,5,OK,,RINNOVO IMMEDIATO,,Firma Estratta
@@ -403,7 +406,7 @@ PARROTS,Luca Citrano,8,OK,,OK,,Firma Estratta
 PARROTS,Dennis Celesia,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 PARROTS,Emilio Catinella (Capitano),10,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 PARROTS,Angelo Di Pietra,11,OK,,RINNOVO IMMEDIATO,,Firma Estratta
-PARROTS,Marco Di paola,17,OK,05/12/2026,OK,19/01/2027,Firma Estratta
+PARROTS,Marco Di paola,17,DA RINNOVARE,,OK,19/01/2027,Firma Estratta
 PARROTS,Giorgio Croce,18,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 PARROTS,Mirko Di paola (Portiere),99,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 PEGASOS,Alessandro Basile (Portiere),1,OK,16/12/2026,OK,,Firma Estratta
@@ -475,7 +478,7 @@ SCORPIONS,Davide Signorelli,13,OK,13/10/2027,NO,,Firma da Golee
 SCORPIONS,Daniele Russo,23,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 SCORPIONS,Settimo Adimino (Capitano),97,OK,,OK,,Firma Estratta
 SHARKS,Stefano Micca (Portiere),1,OK,07/10/2027,NO,,Firma da Golee
-SHARKS,Gianfranco Urso Calè,7,OK,02/12/2026,NO,,Firma da Golee
+SHARKS,Gianfranco Urso Calè,7,DA RINNOVARE,,NO,,Firma da Golee
 SHARKS,Emanuele Sciacovelli,8,OK,09/03/2027,NO,,Firma da Golee
 SHARKS,Antonino La mattina,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 SHARKS,Samuele Casella,10,OK,17/12/2026,OK,18/12/2026,Firma Estratta
@@ -542,6 +545,7 @@ WHITE PANTHERS ,Alessandro Vassallo,7,OK,,OK,,Firma Estratta
 WHITE PANTHERS ,Placido Biondo,10,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 WHITE PANTHERS ,Giovanni Gottuso (Portiere),12,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 WHITE PANTHERS ,Cristian Billeci,21,OK,20/10/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
+WHITE PANTHERS ,Paolo Labruzzo,27,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 WHITE PANTHERS ,Natale D'amore,29,OK,,OK,,Firma Estratta
 WHITE PANTHERS ,Carlo Virzì,33,OK,,OK,,Firma Estratta
 WHITE PANTHERS ,Kevin Pilo,69,OK,,RINNOVO IMMEDIATO,,Firma Estratta
