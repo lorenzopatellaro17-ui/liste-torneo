@@ -23,6 +23,7 @@ BABBALUX,Salvo Catanzaro,7,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 BABBALUX,Giovanni Milano,10,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BABBALUX,Giuseppe Di simone,21,OK,,OK,,Firma Estratta
 BABBALUX,Fabrizio Rizzo,27,OK,,RINNOVO IMMEDIATO,,Firma Estratta
+BABBALUX,Giammarco Rizzo,30,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 BABBALUX,Giuseppe Conigliaro,72,OK,,OK,,Firma Estratta
 BABBALUX,Giuseppe Randazzo,77,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BATS,Alessio Vella (Capitano),4,OK,,OK,,Firma Estratta
@@ -35,6 +36,7 @@ BATS,Antonio Vitti,73,OK,24/03/2027,NO,,Firma da Golee
 BATS,Carmelo Scurato,77,OK,,OK,,Firma Estratta
 BEARS,Roberto Alfano,4,OK,19/10/2027,NO,,Firma da Golee
 BEARS,Paolo Musicò,7,OK,29/10/2027,NO,,Firma da Golee
+BEARS,Ezio Vassallo,8,OK,18/12/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 BEARS,Pietro Freschi,9,OK,19/10/2027,NO,,Firma da Golee
 BEARS,Manuel Alfano (Capitano),10,OK,15/10/2027,NO,,Firma da Golee
 BEARS,Gabriele Varvarotto,11,OK,15/10/2027,NO,,Firma da Golee
@@ -64,7 +66,7 @@ BISONS,Eugenio Monaco (Portiere),47,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BISONS,Giuseppe Pane,69,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BLACK MAMBA,Antonio Di marco,7,OK,25/11/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 BLACK MAMBA,Alessandro Di girolamo,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
-BLACK MAMBA,Francesco Di giovanni (Capitano),10,DA RINNOVARE,,OK,,Firma Estratta
+BLACK MAMBA,Francesco Di giovanni (Capitano),10,OK,,OK,,Firma Estratta
 BLACK MAMBA,Dario Amato (Portiere),12,OK,12/03/2027,NO,,Firma da Golee
 BLACK MAMBA,Francesco Guarneri,17,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 BLACK MAMBA,Giuliano Randazzo,20,OK,15/10/2027,NO,,Firma da Golee
@@ -185,7 +187,7 @@ FLAMINGOS,Domenico Gugliemo (Portiere),13,OK,15/09/2027,NO,,Firma da Golee
 FLAMINGOS,Kite,19,OK,30/11/2027,NO,,Firma da Golee
 FLAMINGOS,Nive,20,OK,,OK,,Firma Estratta
 FLAMINGOS,Janan,21,OK,14/10/2027,NO,,Firma da Golee
-FOXES,Samuele Arcilesi,1,OK,16/09/2027,NO,,Firma da Golee
+FOXES,Samuele Arcilesi (Portiere),1,OK,16/09/2027,NO,,Firma da Golee
 FOXES,Emanuele Dentici,4,OK,15/10/2027,NO,,Firma da Golee
 FOXES,Giuseppe Di liberto,5,OK,05/10/2027,NO,,Firma da Golee
 FOXES,Giovanni Di martino,6,OK,30/10/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
@@ -198,6 +200,7 @@ FOXES,Antonello Rubino (Portiere),12,OK,03/09/2027,NO,,Firma da Golee
 FOXES,Carmelo Bertolino,15,OK,15/10/2027,NO,,Firma da Golee
 FOXES,Vittorio Quattrocchi,17,OK,,OK,,Firma Estratta
 FOXES,Marco Marino,77,OK,04/05/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
+FOXES,Manlio Cordaro (Portiere),81,ASSENTE,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 GIBBONS,Giovanni Compagno (Portiere),1,OK,08/06/2027,NO,,Firma da Golee
 GIBBONS,Antonio Scianna,3,OK,28/04/2027,NO,,Firma da Golee
 GIBBONS,Federico Vitale,4,OK,28/04/2027,NO,,Firma da Golee
@@ -256,6 +259,7 @@ HYPPOS,Fabio Vitale,77,OK,23/10/2027,NO,,Firma da Golee
 HYPPOS,Alessio Occello (Capitano),99,OK,,OK,,Firma Estratta
 JAGUARS,Giovanni Branca (Portiere),1,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 JAGUARS,Carmelo Benefazio (Capitano),5,OK,,OK,,Firma Estratta
+JAGUARS,Alessio Tumminello 05,7,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 JAGUARS,Davide Di martino,8,OK,,OK,,Firma Estratta
 JAGUARS,Giuseppe Moglie,11,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 JAGUARS,Salvo Lombardo,17,OK,,NO,,Firma Estratta
@@ -279,6 +283,7 @@ KANGAROOS,Fabio Errante (Portiere),41,OK,23/02/2027,RINNOVO IMMEDIATO,,Firma Est
 KANGAROOS,Cristian Corrao,19,OK,25/05/2027,NO,,Firma da Golee
 KANGAROOS,Giovanni Cinà,95,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 KING COBRAS,Giorgio Zangara (Portiere),73,OK,09/09/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
+KING COBRAS,Samuele Ingargiola (Portiere),90,OK,07/07/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 KING COBRAS,Giuseppe Montalto,4,OK,,OK,,Firma Estratta
 KING COBRAS,Rosario Di maria,6,OK,14/10/2027,NO,,Firma da Golee
 KING COBRAS,Leo Tomasello,7,OK,14/09/2027,NO,,Firma da Golee
@@ -303,19 +308,21 @@ LADYBUGS,Giuseppe Orso,11,OK,,OK,,Firma Estratta
 LADYBUGS,Cristian Selvaggio,21,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 LADYBUGS,Piero Caruso,22,OK,,OK,,Firma Estratta
 LADYBUGS,Michele Morana (Portiere),77,OK,,RINNOVO IMMEDIATO,,Firma Estratta
-LAMAS,Mattia Scordato (Portiere),12,OK,15/12/2026,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
+LAMAS,Mattia Scordato (Portiere),12,DA RINNOVARE,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 LAMAS,Giuseppe Scordato (Portiere),1,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 LAMAS,Francesco Graviano,4,OK,,OK,,Firma Estratta
 LAMAS,Salvo La licata,5,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 LAMAS,Giusto Galluzzo (Capitano),6,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 LAMAS,Danilo Basile,7,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
+LAMAS,Salvo Di stefano,9,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 LAMAS,Benny Lombardo,17,OK,,OK,,Firma Estratta
 LAMAS,Cristian Priola,23,OK,04/11/2027,NO,,Firma da Golee
 LAMAS,Anthony Cardella,26,OK,27/01/2027,OK,,Firma Estratta
 LAMAS,Alessandro Priolo,29,OK,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 LEOPARDS,Angelo Rubino,4,OK,23/10/2027,NO,,Firma da Golee
 LEOPARDS,Shaidul Abdul,6,OK,13/01/2027,NO,,Firma da Golee
-LEOPARDS,Salvo Mastrolembo,7,OK,22/12/2026,OK,19/01/2027,Firma Estratta
+LEOPARDS,Salvo Mastrolembo,7,DA RINNOVARE,,OK,19/01/2027,Firma Estratta
+LEOPARDS,Giuseppe Barone,8,ASSENTE,,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma Estratta
 LEOPARDS,Mattia Siragusa,10,OK,03/02/2027,OK,,Firma Estratta
 LEOPARDS,Alessio Occello (Capitano),17,OK,,OK,,Firma Estratta
 LEOPARDS,Giovanni Licata,18,OK,,OK,,Firma Estratta
@@ -353,7 +360,7 @@ MONKEYS,Dario Giacalone (Capitano),21,OK,,OK,,Firma Estratta
 MONKEYS,Davide Quaranta,40,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 MONKEYS,Davide Marasà,104,OK,,RINNOVO IMMEDIATO,,Firma Estratta
 MONKEYS,Daniele Tuzzolino,18,OK,25/11/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
-MONKEYS,Alessio Perez,99,OK,26/03/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
+MONKEYS,Alessio Perez (Portiere),99,OK,26/03/2027,TESSERAMENTO SUCCESSIVO AL 22 OTT,,Firma da Golee
 OCTOPUS,Domenico La porta (Portiere),1,OK,22/10/2027,NO,,Firma da Golee
 OCTOPUS,Samuele Nicosia,7,OK,,OK,,Firma Estratta
 OCTOPUS,Salvo Ferrante,10,OK,,OK,,Firma Estratta
